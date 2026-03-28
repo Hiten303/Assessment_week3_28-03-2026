@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.10.0 on win32)" generated="2026-03-28T14:42:41.040409" rpa="false" schemaversion="5">
+<suite id="s1" name="Task1" source="D:\Assessment_week3_28-03-2026\task1.robot">
+<test id="s1-t1" name="Handle Myntra Product" line="9">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-28T14:42:41.262153" level="INFO">Opening browser 'chrome' to base url 'https://www.myntra.com/'.</msg>
+<arg>${URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-28T14:42:41.262153" elapsed="4.935592"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-03-28T14:42:46.197745" elapsed="0.031112"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-28T14:42:49.233707" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-28T14:42:46.228857" elapsed="3.004850"/>
+</kw>
+<kw name="Mouse Over" owner="SeleniumLibrary">
+<msg time="2026-03-28T14:42:49.233707" level="INFO">Simulating Mouse Over on element 'xpath=//a[@data-group="women"]'.</msg>
+<arg>xpath=//a[@data-group="women"]</arg>
+<doc>Simulates hovering the mouse over the element ``locator``.</doc>
+<status status="PASS" start="2026-03-28T14:42:49.233707" elapsed="0.287852"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-28T14:42:51.534867" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-28T14:42:49.521559" elapsed="2.013308"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-28T14:42:51.534867" level="INFO">Clicking element 'xpath=//a[contains(text(),"Lehenga Cholis")]'.</msg>
+<arg>xpath=//a[contains(text(),"Lehenga Cholis")]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T14:42:51.534867" elapsed="1.620524"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-28T14:42:56.157349" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-28T14:42:53.156389" elapsed="3.000960"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>xpath=//label[contains(text(),"Blue")]</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-03-28T14:42:56.158350" elapsed="0.290729"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-28T14:42:58.451185" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-28T14:42:56.449079" elapsed="2.002106"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-28T14:42:58.453178" level="INFO">Clicking element 'xpath=//label[contains(.,"Blue")]'.</msg>
+<arg>xpath=//label[contains(.,"Blue")]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T14:42:58.452179" elapsed="0.114050"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-28T14:43:01.568795" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-28T14:42:58.567226" elapsed="3.001569"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-03-28T14:43:01.594406" level="INFO">${product_name} = MADHURAM</msg>
+<var>${product_name}</var>
+<arg>xpath=(//h3[contains(@class,"product-brand")])[1]</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T14:43:01.569713" elapsed="0.024693"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Product Name: ${product_name}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-28T14:43:01.595400" elapsed="0.000000"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-28T14:43:04.602924" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-28T14:43:01.596569" elapsed="3.006355"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-28T14:43:04.603988" elapsed="2.207927"/>
+</kw>
+<status status="PASS" start="2026-03-28T14:42:41.262153" elapsed="25.549762"/>
+</test>
+<status status="PASS" start="2026-03-28T14:42:41.040409" elapsed="25.771506"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Task1" id="s1" pass="1" fail="0" skip="0">Task1</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
